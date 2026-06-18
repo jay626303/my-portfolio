@@ -69,7 +69,7 @@ export function About() {
                   {/* Portrait Image container */}
                   <div className="relative w-[240px] h-[240px] rounded-full overflow-hidden border border-white/20 bg-[#050505]">
                     <img
-                      src="/src/assets/images/Gemini_Generated_Image_2ff5ry2ff5ry2ff5.png"
+                      src="/image/profile_photo_1780683816639.png"
                       alt="Jayprakash Ahirwar Portrait"
                       referrerPolicy="no-referrer"
                       className="object-cover object-top scale-105 group-hover:scale-110 transition-transform duration-700 block"
